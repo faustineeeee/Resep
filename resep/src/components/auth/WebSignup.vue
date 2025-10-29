@@ -19,10 +19,18 @@
           <base-input type="text" identity="username" placeholder="Your username" label="Username"></base-input>
         </div>
         <div class="my-4">
-          <base-input type="text" identity="email" placeholder="" label="Lastname"></base-input>
+          <base-input type="text" identity="email" placeholder="Your email address" label="Lastname"></base-input>
         </div>
-        <div class="my-4"><!-- Password --></div>
-        <div class="my-4"><!-- Confirm Password --></div>
+        <div class="my-4"><base-input type="text" identity="password" placeholder="Your password" label="Password"></base-input></div>
+        <div class="my-4">
+          <base-input type="text" identity="confirmationPassword" placeholder="Same with password" label="Confirmation Password"></base-input>
+          <base-input type="file" identity="recipeImage" label="Profile Photo" isImage="true">
+            <div class="border pt-q mt-2 rounded-circle">
+              <img src="../../assets/images/Logo.png" class="rounded-circle" width="140" height="150" style="object-fit:cover" />
+              <!-- <div -->
+            </div>
+          </base-input>
+        </div>
       </form>
       <div class="text-center mt-4">
         <p class="fw-semibold">
